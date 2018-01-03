@@ -14,6 +14,7 @@ Welcome to the Wii-U-Firmware-Emulator wiki!
   * [[PPCInterpreter]]
 * [[ARMCore]]
 * [[PPCCore]]
+* [[PPCLockMgr]]
 * [[SHA1]]
 
 # Exceptions
