@@ -1,4 +1,4 @@
-[[Home]] > PhysicalMemory([[IPhysicalMemory]])
+[[Home]] > PhysicalMemory ([[IPhysicalMemory]])
 ---
 
 This class uses real memory buffers to store data.
