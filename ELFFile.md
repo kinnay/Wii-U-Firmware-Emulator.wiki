@@ -5,7 +5,7 @@
 ## ELFFile.\_\_init\_\_(data: bytes)
 Parses data as an ELF file.   
 Raises NotImplementedError if the ELF file is in 64-bit format.   
-Raises ParseError if the ELF file is malformed.
+Raises ParseError if the ELF file is malformed.   
 Raises OverflowError if the ELF file causes the parser to attempt a read outside of the data buffer.
 
 # Attributes
