@@ -5,7 +5,7 @@
 ## ELFFile.\_\_init\_\_(data: bytes)
 Parses data as an ELF file.   
 Raises NotImplementedError if the ELF file is in 64-bit format.   
-Raises pyemu.ParseError if the ELF file is malformed.
+Raises ParseError if the ELF file is malformed.
 
 # Attributes
 | Name | Type | Description |
