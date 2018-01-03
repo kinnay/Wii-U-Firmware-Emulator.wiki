@@ -4,7 +4,7 @@
 An abstract base class that represents an address translation mechanism.
 
 # Methods
-## IVirtualMemory.translate(addr: int = DataRead) -> int
+## IVirtualMemory.translate(addr: int, type: int = DataRead) -> int
 
 # Constants
 | Name | Value |
