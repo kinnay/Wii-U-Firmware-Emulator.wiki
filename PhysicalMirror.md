@@ -1,4 +1,5 @@
 [[Home]] > PhysicalMirror ([[IPhysicalMemory]])
+---
 
 Passes all memory accesses down to another physical memory object after putting them through an address translator.
 
