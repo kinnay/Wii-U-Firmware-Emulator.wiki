@@ -2,7 +2,7 @@
 ---
 
 # Methods
-## ELFFile.\_\_init\_\_(data: bytes)
+### ELFFile.\_\_init\_\_(data: bytes)
 Parses data as an ELF file.
 
 Raises NotImplementedError if the ELF file is in 64-bit format.   
