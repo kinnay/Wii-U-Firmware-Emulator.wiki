@@ -2,7 +2,7 @@
 ---
 
 ## Methods
-### \_\_init\_\_(reservation: PPCLockMgr)
+### \_\_init\_\_(reservation: [[PPCLockMgr]])
 The reservation object is required for atomic operations performed by stwcx/lwarx instructions. To ensure atomicity across multiple cores, pass the same reservation object to each of them.
 
 ### reg(reg: int) -> int
