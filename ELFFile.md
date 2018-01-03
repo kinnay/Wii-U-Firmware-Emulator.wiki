@@ -1,7 +1,7 @@
 [[Home]] > ELFFile
 ---
 
-# Methods
+## Methods
 ### ELFFile.\_\_init\_\_(data: bytes)
 Parses data as an ELF file.
 
@@ -9,7 +9,7 @@ Raises NotImplementedError if the ELF file is in 64-bit format.
 Raises OverflowError if the ELF file causes the parser to attempt a read outside of the data buffer.   
 Raises ParseError if the ELF file is malformed in any other way.
 
-# Attributes
+## Attributes
 | Name | Type | Description |
 | --- | --- | --- |
 | bitsize | int | e_ident[EI_CLASS] (X32 or X64) |
@@ -22,7 +22,7 @@ Raises ParseError if the ELF file is malformed in any other way.
 | flags | int | e_flags |
 | programs | list&lt;[[ELFProgram]]&gt; | List of programs |
 
-# Constants
+## Constants
 | Name | Value |
 | --- | --- |
 | X32 | 1 |
