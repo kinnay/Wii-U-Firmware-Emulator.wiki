@@ -2,34 +2,34 @@
 ---
 
 ## Methods
-### \_\_init\_\_(reservation: [[PPCLockMgr]])
+### PPCCore.\_\_init\_\_(reservation: [[PPCLockMgr]])
 The reservation object is required for atomic operations performed by stwcx/lwarx instructions. To ensure atomicity across multiple cores, pass the same reservation object to each of them.
 
-### reg(reg: int) -> int
-### setreg(reg: int, value: int) -> None
-### spr(reg: int) -> int
-### setspr(reg: int, value: int) -> None
-### pc() -> int
-### setpc(value: int) -> None
-### cr() -> int
-### setcr(value: int) -> None
-### msr() -> int
-### setmsr(value: int) -> None
-### trigger_exception(type: int) -> None
+### PPCCore.reg(reg: int) -> int
+### PPCCore.setreg(reg: int, value: int) -> None
+### PPCCore.spr(reg: int) -> int
+### PPCCore.setspr(reg: int, value: int) -> None
+### PPCCore.pc() -> int
+### PPCCore.setpc(value: int) -> None
+### PPCCore.cr() -> int
+### PPCCore.setcr(value: int) -> None
+### PPCCore.msr() -> int
+### PPCCore.setmsr(value: int) -> None
+### PPCCore.trigger_exception(type: int) -> None
 
-### on_spr_read(callback: Callable) -> None
+### PPCCore.on_spr_read(callback: Callable) -> None
 This function is called on SPR reads that are not implemented by the PPCCore class.
 
-### on_spr_write(callback: Callable) -> None
+### PPCCore.on_spr_write(callback: Callable) -> None
 This function is called on SPR writes that are not implemented by the PPCCore class.
 
-### on_msr_write(callback: Callable) -> None
+### PPCCore.on_msr_write(callback: Callable) -> None
 This function is called when the MSR is changed (either manually or by the interpreter)
 
-### on_sr_read(callback: Callable) -> None
+### PPCCore.on_sr_read(callback: Callable) -> None
 This function is called when the interpreter executes a mfsr instruction.
 
-### on_sr_write(callback: Callable) -> None
+### PPCCore.on_sr_write(callback: Callable) -> None
 This function is called when the interpreter executes a mtsr instruction.
 
 ## Constants
