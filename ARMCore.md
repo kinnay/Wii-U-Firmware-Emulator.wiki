@@ -1,4 +1,5 @@
 [[Home]] > ARMCore
+---
 
 ## Methods
 ### ARMCore.reg(reg: int) -> int
