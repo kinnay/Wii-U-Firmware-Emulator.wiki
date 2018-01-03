@@ -1,5 +1,5 @@
 [[Home]] > PPCInterpreter ([[Interpreter]])
 ---
 
-## Methods
+## Methods (also see [[Interpreter]])
 ### PPCInterpreter.\_\_init\_\_(core: [[PPCCore]], physmem: [[IPhysicalMemory]], virtmem: [[IVirtualMemory]], bigEndian: bool)
