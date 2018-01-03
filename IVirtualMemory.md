@@ -1,12 +1,12 @@
 [[Home]] > IVirtualMemory
 ---
 
-An abstract base class that represents an address translation mechanism.
+An abstract base class for address translation.
 
-# Methods
-## IVirtualMemory.translate(addr: int, type: int = DataRead) -> int
+## Methods
+### IVirtualMemory.translate(addr: int, type: int = DataRead) -> int
 
-# Constants
+## Constants
 | Name | Value |
 | --- | --- |
 | INSTRUCTION | 0 |
