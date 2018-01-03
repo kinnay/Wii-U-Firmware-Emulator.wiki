@@ -1,7 +1,7 @@
 [[Home]] > ELFProgram
 ---
 
-# Attributes
+## Attributes
 | Name | Type | Description |
 | --- | --- | --- |
 | type | int | p_type |
@@ -13,7 +13,7 @@
 | flags | int | p_flags |
 | alignment | int | p_align |
 
-# Constants
+## Constants
 | Name | Value |
 | --- | --- |
 | PT_NULL | 0 |
