@@ -1,4 +1,5 @@
 Welcome to the Wii-U-Firmware-Emulator wiki!
+# Classes
 * [[ELFFile]]
 * [[ELFProgram]]
 * [[IPhysicalMemory]]
@@ -14,3 +15,6 @@ Welcome to the Wii-U-Firmware-Emulator wiki!
 * [[ARMCore]]
 * [[PPCCore]]
 * [[SHA1]]
+
+# Exceptions
+* ParseError
