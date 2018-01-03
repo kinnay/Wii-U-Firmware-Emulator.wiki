@@ -7,8 +7,9 @@ The length of data must be exactly 0x40 bytes.
 
 ## Attributes
 These attributes can be both read and written.
+
 | Name | Type | Description |
-| --- | --- |
+| --- | --- | --- |
 | h0 | int | First part of calculated hash |
 | h1 | int | Second part of calculated hash |
 | h2 | int | Third part of calculated hash |
