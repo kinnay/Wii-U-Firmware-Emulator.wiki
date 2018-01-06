@@ -1,4 +1,7 @@
 Welcome to the Wii-U-Firmware-Emulator wiki!
+
+NOTE: This wiki may contain outdated information.
+
 # Classes
 * [[ELFFile]]
 * [[ELFProgram]]
