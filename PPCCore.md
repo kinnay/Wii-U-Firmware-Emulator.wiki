@@ -15,6 +15,8 @@ The reservation object is required for atomic operations performed by stwcx/lwar
 ### PPCCore.setcr(value: int) -> None
 ### PPCCore.msr() -> int
 ### PPCCore.setmsr(value: int) -> None
+### PPCCore.tb() -> int
+### PPCCore.settb(value: int) -> None
 ### PPCCore.trigger_exception(type: int) -> None
 
 ### PPCCore.on_spr_read(callback: Callable) -> None
